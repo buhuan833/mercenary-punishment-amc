@@ -1,0 +1,4 @@
+label,mechanism,seed,r,f,m,gamma,total,burn,aggregate_only,snapshots,run_id,L,initial_q,initial_D,initial_punishers,q_mean,w_mean,loss_mean,q_final,cumulative_system_loss,success_q02,success_q05,path
+spatial,P,401,3.5,0.5,0.8,1.0,10000,5000,False,"[0, 10, 50, 100, 10000]",8c670faf45347bf82aa8,100,0.6000000000000001,0.4,0.2,0.0,0.0,0.0,0.0,48610.50000000001,False,False,runs/spatial/8c670faf45347bf82aa8
+spatial,P,401,3.5,0.5,0.8,0.25,10000,5000,False,"[0, 10, 50, 100, 10000]",1ecfda5984b4d82f82a0,100,0.6000000000000001,0.4,0.2,1.0,2.5,0.0,1.0,308609.2499999999,True,True,runs/spatial/1ecfda5984b4d82f82a0
+spatial,H,401,3.5,0.5,0.8,0.25,10000,5000,False,"[0, 10, 50, 100, 10000]",85022ff84e71fdcd0966,100,0.6,0.2,0.2,0.34072,0.3243759999999999,0.527424,0.3259,264559151.99983224,True,False,runs/spatial/85022ff84e71fdcd0966

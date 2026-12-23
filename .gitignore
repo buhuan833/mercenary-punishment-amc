@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.nbc
+*.nbi
+*.pdf
+*.png
+*.tiff
+checks/
+qa/
+fig8/summary.csv
+.venv/
